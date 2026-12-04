@@ -1,0 +1,11 @@
+customer_id,customer_name,city,region
+1,Rahul Sharma,Mumbai,West
+2,Priya Patel,Ahmedabad,West
+3,Aman Verma,Delhi,North
+4,Neha Singh,Lucknow,North
+5,Rohit Kumar,Bangalore,South
+6,Sneha Reddy,Hyderabad,South
+7,Karan Das,Kolkata,East
+8,Anjali Mehta,Pune,West
+9,Vikram Roy,Bhubaneswar,East
+10,Pooja Shah,,

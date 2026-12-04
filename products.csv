@@ -1,0 +1,11 @@
+product_id,product_name,category,cost_price,selling_price
+101,Laptop,Electronics,35000,45000
+102,Smartphone,Electronics,12000,18000
+103,Headphones,Electronics,800,1500
+104,Smartwatch,Electronics,2000,3500
+105,Office Chair,Furniture,3000,5000
+106,Study Table,Furniture,4000,6500
+107,T-Shirt,Clothing,300,700
+108,Jeans,Clothing,600,1200
+109,Shoes,Footwear,1000,2200
+110,Sandals,Footwear,400,900

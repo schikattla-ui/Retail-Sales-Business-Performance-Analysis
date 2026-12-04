@@ -1,0 +1,23 @@
+// Create as New table
+Calendar = ADDCOLUMNS(CALENDAR(MIN(orders[order_date]), MAX(orders[order_date])), "Month", FORMAT([Date], "yyyy-MM"), "MonthSort", YEAR([Date])*100+MONTH([Date]))
+
+// Create each as a separate New measure
+Revenue = CALCULATE(SUMX(order_items, order_items[quantity]*order_items[unit_price]), KEEPFILTERS(orders[order_status] = "Completed"))
+
+Total Cost = CALCULATE(SUMX(order_items, order_items[quantity]*order_items[unit_cost]), KEEPFILTERS(orders[order_status] = "Completed"))
+
+Gross Profit = [Revenue] - [Total Cost]
+
+Gross Margin = DIVIDE([Gross Profit], [Revenue])
+
+Total Orders = DISTINCTCOUNT(orders[order_id])
+
+Completed Orders = CALCULATE([Total Orders], KEEPFILTERS(orders[order_status] = "Completed"))
+
+Cancelled Orders = CALCULATE([Total Orders], KEEPFILTERS(orders[order_status] = "Cancelled"))
+
+Cancellation Rate = DIVIDE([Cancelled Orders], [Total Orders])
+
+Average Order Value = DIVIDE([Revenue], [Completed Orders])
+
+Units Sold = CALCULATE(SUM(order_items[quantity]), KEEPFILTERS(orders[order_status] = "Completed"))
