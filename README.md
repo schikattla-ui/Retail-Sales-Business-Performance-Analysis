@@ -3,80 +3,173 @@
 
 ## Project Overview
 
-This project focuses on analyzing retail sales data using MySQL to understand sales performance, profitability, customer behavior and product performance.
+An end-to-end retail analytics project using SQL, Excel and Power BI to analyze sales performance, profitability, product performance and regional revenue.
 
-The project uses a sample retail dataset and covers database creation, data cleaning, exploratory data analysis and business analysis.
+The project demonstrates how raw transactional data can be transformed into meaningful business insights through data cleaning, analysis and interactive dashboards.
 
-## Tools Used
+## Business Objectives
 
-- MySQL
-- MySQL Workbench
-- GitHub
+- Analyze total revenue, cost and profitability.
+- Identify top-performing products and categories.
+- Analyze monthly revenue trends.
+- Compare regional business performance.
+- Track completed orders.
+- Develop interactive dashboards for business decision-making.
 
-## Dataset
+## Tools & Technologies
 
-The project contains four related tables:
+| Tool | Purpose |
+|------|---------|
+| MySQL | Database management and business analysis |
+| Microsoft Excel | Formulas, Pivot Tables and charts |
+| Power Query | Data cleaning and transformation |
+| Power BI | Data modelling and interactive dashboards |
+| DAX | Business KPI calculations |
+| GitHub | Project documentation and version control |
 
-| Table | Description | Records |
+## Dataset Overview
 
-| customers | Customer details and regions | 10 |
-| products | Product details and pricing | 10 |
-| orders | Order dates and status | 20 |
-| order_items | Product quantities and transaction details | 30 |
+The project uses a simulated retail dataset covering January to June 2026.
 
-The dataset is simulated for learning and analysis purposes.
-
-## Project Objectives
-
-- Calculate total revenue, cost and gross profit.
-- Analyze product and category performance.
-- Identify high-value customers.
-- Understand regional sales performance.
-- Analyze monthly sales trends.
-- Calculate gross profit margin.
-- Understand order status distribution.
+- 10 Customers
+- 10 Products
+- 20 Orders
+- 30 Order Items
+- 4 Product Categories
+- 4 Sales Regions
 
 ## Project Workflow
 
-1. Database and table creation
-2. Data insertion
-3. Data cleaning and validation
-4. Exploratory data analysis
-5. Business performance analysis
-6. Advanced SQL analysis
-7. Business insights
+1. Database creation and data insertion using SQL.
+2. Data validation and exploratory data analysis.
+3. Business analysis using SQL queries.
+4. Excel formula-based analysis and reporting.
+5. Regional analysis using Pivot Tables and Pivot Charts.
+6. Data cleaning using Power Query.
+7. Data modelling and table relationships in Power BI.
+8. KPI calculations using DAX.
+9. Interactive dashboard development and testing.
 
-## Business Metrics
+## SQL Analysis
 
-- Revenue = Quantity x Unit Price
-- Total Cost = Quantity x Unit Cost
-- Gross Profit = Revenue - Total Cost
-- Profit Margin = (Gross Profit / Revenue) x 100
+The SQL analysis includes:
 
-Only completed orders are considered for financial calculations.
-
-## SQL Concepts Used
-
-- SELECT, WHERE and ORDER BY
-- Aggregate functions
+- Joins and aggregations
 - GROUP BY and HAVING
-- INNER JOIN and LEFT JOIN
 - Subqueries
-- CASE statements
-- COALESCE
-- SQL Views
 - Common Table Expressions (CTEs)
-- Window Functions
+- Window functions
+- CASE statements
+- NULL value handling
+- Revenue and profitability analysis
 
-## How to Run the Project
+## Excel Dashboard
 
-1. Download the retail_analytics.sql file.
-2. Open MySQL Workbench.
-3. Connect to the MySQL Server.
-4. Open the SQL file.
-5. Execute the script on a fresh database setup.
-6. Review the query results.
+The Excel workbook includes:
+
+- Revenue, cost and profit calculations
+- Profit margin analysis
+- Monthly sales performance
+- Category-wise performance
+- Regional Pivot Table
+- Regional Pivot Chart
+
+### Excel Dashboard Preview
+
+![Excel Dashboard](Excel_Dashboard_Preview.png)
+
+## Power BI Dashboard
+
+The interactive Power BI dashboard includes:
+
+- Total Revenue
+- Total Cost
+- Gross Profit
+- Profit Margin
+- Completed Orders
+- Monthly Revenue Trend
+- Revenue by Category
+- Revenue by Region
+- Top 5 Products by Revenue
+- Region and Category Slicers
+
+### Power BI Dashboard Preview
+
+![Power BI Dashboard](Dashboard_Preview.png)
+
+## Key Performance Indicators
+
+| KPI | Result |
+|-----|--------|
+| Total Revenue | INR 396,700 |
+| Total Cost | INR 272,000 |
+| Gross Profit | INR 124,700 |
+| Profit Margin | 31.43% |
+| Completed Orders | 17 |
+
+Only completed orders are included in financial calculations.
+
+## Key Business Insights
+
+- Electronics is the highest revenue-generating category.
+- Laptop is the highest revenue-generating product.
+- West is the leading region by revenue.
+- April recorded the highest monthly revenue.
+- March recorded the lowest monthly revenue.
+- The business achieved a gross profit margin of approximately 31%.
+
+## Repository Structure
+
+```text
+Retail-Sales-Business-Performance-Analysis/
+│
+├── retail_analytics.sql
+├── Retail_Analytics.xlsx
+├── Retail_Analytics_Dashboard.pbix
+├── Dashboard_Preview.png
+├── Excel_Dashboard_Preview.png
+├── customers.csv
+├── products.csv
+├── orders.csv
+├── order_items.csv
+├── DAX.txt
+└── README.md
+```
+
+## How to Use
+
+1. Download or clone this repository.
+2. Execute the SQL script in MySQL Workbench.
+3. Open the Excel workbook in Microsoft Excel.
+4. Open the PBIX file in Power BI Desktop.
+5. Explore the dashboard using the interactive slicers.
+
+If refreshing the Power BI dataset, update the CSV source paths to match your local folder.
+
+## Skills Demonstrated
+
+- Data Cleaning
+- Data Analysis
+- SQL Querying
+- Data Modelling
+- Business Intelligence
+- Data Visualization
+- Excel Reporting
+- DAX Calculations
+- Business Performance Analysis
 
 ## Conclusion
 
-This project helped me understand how SQL can be used to analyze retail data and answer business-related questions. It also provided practical experience in database management, data analysis and business performance reporting.
+This project demonstrates a complete analytics workflow from raw retail data to business insights using SQL, Excel and Power BI.
+
+The project was developed for educational and portfolio purposes using simulated retail data.
+
+## Author
+
+Shivakumar Chikattla
+
+B.Tech Computer Science and Engineering (AI & ML)
+
+Aspiring Data Analyst / Business Analyst
+
+[GitHub Profile](https://github.com/schikattla-ui)
